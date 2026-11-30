@@ -1,23 +1,14 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+<!-- Versión vigente. Revisar solo si cambian las prácticas descritas o la normativa aplicable. -->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Política de Privacidad — QuackDoku</title>
 <meta name="description" content="Política de privacidad de QuackDoku: qué datos trata el juego, cuáles se guardan solo en el dispositivo y cuáles se envían para la Liga diaria.">
 <meta name="author" content="Héctor Mavrogenis">
 <meta name="theme-color" content="#fbfaf8">
-<!--
-  NOTA PARA EL DESARROLLADOR · QuackDoku
-  1) Si el buzón soporte@quackdoku.com todavía no existe, créalo en tu proveedor
-     de correo o sustituye todas las apariciones de esa dirección por la real.
-     En el contenido están marcadas con la clase CSS "todo".
-  2) Fecha de publicación / última actualización: 30 de noviembre de 2026.
-     Actualiza esta fecha (y las dos del pie de página) cada vez que cambies
-     la política.
-  3) Página estática y autocontenida: no hay CDN, ni fuentes, ni imágenes
-     externas. Se puede publicar tal cual en GitHub Pages.
--->
+
 <style>
   :root{
     color-scheme: light;
@@ -186,14 +177,6 @@
   .callout p:first-child{ margin-top: 0; }
   .callout p:last-child{ margin-bottom: 0; }
 
-  mark.todo{
-    background: var(--warn-bg);
-    color: inherit;
-    padding: 0 .18em;
-    border-bottom: 2px dotted var(--warn-line);
-    border-radius: 2px;
-  }
-
   dl.facts{
     display: grid;
     grid-template-columns: max-content 1fr;
@@ -286,7 +269,6 @@
     h1, h2, h3, h4{ break-after: avoid; }
     .lang-sep{ break-before: page; margin: 0 0 14px; }
     .back-top{ display: none; }
-    mark.todo{ background: none; border-bottom: 1px dotted #555555; }
     .doc-foot{ margin-top: 24px; }
   }
 </style>
@@ -297,7 +279,7 @@
 <div class="wrap">
 
   <header class="doc-head" id="top">
-    <p class="kicker">QuackDoku · Juego de puzzles para Android</p>
+    <p class="kicker">QuackDoku · Juego de puzzles para Android e iOS</p>
     <h1>Política de Privacidad — QuackDoku</h1>
     <p class="lead">Esta política explica qué datos trata QuackDoku, dónde se guardan y para qué. Está escrita para entenderse sin conocimientos técnicos.</p>
     <p class="meta">Última actualización: <time datetime="2026-11-30">30 de noviembre de 2026</time> · <a href="#english" lang="en">English version</a></p>
@@ -311,7 +293,7 @@
       <li><a href="#datos">Qué datos tratamos</a></li>
       <li><a href="#no-recogemos">Datos que NO recogemos</a></li>
       <li><a href="#clasificacion">Clasificación pública</a></li>
-      <li><a href="#compras">Compras en Google Play</a></li>
+      <li><a href="#compras">Compras en Google Play y App Store</a></li>
       <li><a href="#anuncios">Anuncios</a></li>
       <li><a href="#proveedores">Proveedores y transferencias internacionales</a></li>
       <li><a href="#conservacion">Conservación</a></li>
@@ -332,10 +314,11 @@
       <ul>
         <li><strong>No necesitas cuenta.</strong> Puedes jugar sin registrarte y sin darnos tu nombre, correo o teléfono.</li>
         <li><strong>Casi todo se queda en tu móvil.</strong> Progreso, puntuación, Duck-coins, skins, avatar y ajustes se guardan solo en el dispositivo y no se envían.</li>
+        <li><strong>Disponible en Android y próximamente en iOS.</strong> La misma política se aplica a ambas plataformas.</li>
         <li><strong>La Liga diaria sí usa un servidor.</strong> Para participar enviamos un identificador anónimo, un apodo y tu puntuación del día; la clasificación es pública para el resto de jugadores.</li>
-        <li><strong>Los pagos los gestiona Google Play.</strong> No recibimos ni guardamos los datos de tu tarjeta.</li>
-        <li><strong>Los anuncios son simulados.</strong> Ahora mismo no hay ningún SDK publicitario de terceros que recoja datos.</li>
-        <li><strong>Puedes ejercer tus derechos</strong> escribiendo a <a href="mailto:soporte@quackdoku.com">soporte@quackdoku.com</a>.</li>
+        <li><strong>Los pagos los gestionan Google Play y Apple.</strong> En Android se gestionan con Google Play y en iOS con el Apple App Store; no recibimos ni guardamos los datos de tu tarjeta.</li>
+        <li><strong>Los anuncios se sirven con Google AdMob.</strong> AdMob puede tratar el Advertising ID y datos técnicos para mostrar y medir los anuncios y prevenir el fraude (ver sección 7).</li>
+        <li><strong>Puedes ejercer tus derechos</strong> escribiendo a <a href="mailto:quackdoku@gmail.com">quackdoku@gmail.com</a>.</li>
       </ul>
     </section>
 
@@ -346,20 +329,20 @@
         <dt>Responsable</dt>
         <dd>Héctor Mavrogenis — desarrollador individual (persona física), España.</dd>
         <dt>Aplicación</dt>
-        <dd>QuackDoku, juego de puzzles para Android.</dd>
+        <dd>QuackDoku, juego de puzzles para Android e iOS.</dd>
         <dt>Identificador de la app</dt>
         <dd><code>com.hectormd1.quackdoku</code></dd>
         <dt>Plataformas</dt>
-        <dd>Android. Hay una versión para iOS prevista, todavía no publicada.</dd>
+        <dd>Android y próximamente iOS. La misma política se aplica a ambas plataformas.</dd>
         <dt>Contacto de privacidad</dt>
-        <dd><a href="mailto:soporte@quackdoku.com"><mark class="todo" title="Sustituir si el buzón aún no existe">soporte@quackdoku.com</mark></a></dd>
+        <dd><a href="mailto:quackdoku@gmail.com">quackdoku@gmail.com</a></dd>
       </dl>
       <p>Para cualquier cuestión relacionada con esta política, escribe a la dirección anterior.</p>
     </section>
 
     <section id="datos" aria-labelledby="datos-titulo">
       <h2 id="datos-titulo">3. Qué datos tratamos</h2>
-      <p>Distinguimos dos grupos: los datos que se quedan en tu dispositivo y los que se envían a nuestro proveedor para la Liga diaria. No tratamos nada más. Aplicamos el principio de minimización: solo tratamos lo necesario para que el juego funcione y para la Liga.</p>
+      <p>Distinguimos dos grupos: los datos que se quedan en tu dispositivo y los que se envían a nuestro proveedor para la Liga diaria. No tratamos nada más de forma directa. Aplicamos el principio de minimización: solo tratamos lo necesario para que el juego funcione y para la Liga.</p>
 
       <div class="table-wrap">
         <table>
@@ -435,19 +418,18 @@
 
     <section id="no-recogemos" aria-labelledby="no-recogemos-titulo">
       <h2 id="no-recogemos-titulo">4. Datos que NO recogemos</h2>
-      <p>No recogemos ni solicitamos:</p>
+      <p>El desarrollador no recoge ni solicita directamente:</p>
       <ul>
         <li>Tu correo electrónico.</li>
         <li>Tu nombre real (no es obligatorio; consulta el aviso sobre el apodo en la sección 5).</li>
         <li>Tu número de teléfono.</li>
         <li>Tus contactos.</li>
-        <li>Tu ubicación.</li>
+        <li>Tu ubicación precisa (GPS).</li>
         <li>Tu cámara o tu micrófono.</li>
         <li>Tus ficheros, fotos o documentos.</li>
-        <li>Tu Advertising ID (identificador publicitario).</li>
         <li>Identificadores de hardware, como el IMEI o la dirección MAC.</li>
       </ul>
-      <p>Tampoco creamos cuentas ni almacenamos contraseñas. El apodo es el único campo de texto libre; si escribes ahí tu nombre real, se tratará como un apodo público (ver sección 5).</p>
+      <p>En concreto, el desarrollador no recoge directamente tu correo, teléfono, contactos, ubicación precisa, cámara, micrófono ni ficheros. No obstante, los proveedores de publicidad pueden tratar el Advertising ID y otros datos técnicos tal como se explica en la sección 7; el desarrollador no los recibe ni los almacena. Tampoco creamos cuentas ni almacenamos contraseñas. El apodo es el único campo de texto libre; si escribes ahí tu nombre real, se tratará como un apodo público (ver sección 5).</p>
     </section>
 
     <section id="clasificacion" aria-labelledby="clasificacion-titulo">
@@ -460,17 +442,18 @@
     </section>
 
     <section id="compras" aria-labelledby="compras-titulo">
-      <h2 id="compras-titulo">6. Compras en Google Play</h2>
-      <p>Los packs de Duck-coins que se compran con dinero real se procesan a través de <strong>Google Play</strong>. Google gestiona el pago y actúa como plataforma de facturación.</p>
-      <p>Nosotros <strong>no recibimos ni almacenamos datos de tarjeta</strong> ni información bancaria. Solo recibimos de Google la confirmación de la compra y el identificador del producto adquirido; con eso acreditamos las monedas en tu dispositivo.</p>
-      <p>El tratamiento de los datos de pago por parte de Google se rige por la <a href="https://policies.google.com/privacy">política de privacidad de Google</a>.</p>
-      <p class="fine">En las versiones en las que la compra todavía es simulada no se realiza ningún cargo real.</p>
+      <h2 id="compras-titulo">6. Compras en Google Play y App Store</h2>
+      <p>Los packs de Duck-coins que se compran con dinero real se procesan a través de <strong>Google Play</strong> en Android y del <strong>Apple App Store</strong> (compras dentro de la app, o In-App Purchase) en iOS. Cada plataforma gestiona el pago y actúa como sistema de facturación.</p>
+      <p>Nosotros <strong>no recibimos ni almacenamos datos de tarjeta ni de pago</strong>. Solo recibimos de la plataforma la confirmación de la compra y el identificador del producto adquirido; con eso acreditamos las monedas en tu dispositivo.</p>
+      <p>El tratamiento de los datos de pago por parte de Google se rige por la <a href="https://policies.google.com/privacy">política de privacidad de Google Play</a>; el de Apple, por la <a href="https://www.apple.com/legal/privacy/">política de privacidad de Apple</a>.</p>
     </section>
 
     <section id="anuncios" aria-labelledby="anuncios-titulo">
       <h2 id="anuncios-titulo">7. Anuncios</h2>
-      <p>Actualmente los anuncios de QuackDoku son <strong>simulados</strong>: se muestran dentro del propio juego y no están conectados a ninguna red publicitaria. No hay ningún SDK publicitario de terceros integrado y, por tanto, ningún proveedor de anuncios recoge datos a través de la app en este momento.</p>
-      <p>Si en el futuro activamos anuncios reales (por ejemplo, Google AdMob), actualizaremos esta política antes de activarlos y explicaremos qué datos recoge el proveedor de anuncios, con qué finalidad y sobre qué base jurídica. No afirmamos que hoy se recojan datos publicitarios, porque no es el caso.</p>
+      <p>QuackDoku muestra anuncios, incluidos <strong>anuncios recompensados</strong>, a través de <strong>Google AdMob</strong>, un proveedor publicitario externo.</p>
+      <p>AdMob puede recoger y tratar datos como el <strong>identificador de publicidad del dispositivo (Advertising ID / IDFA)</strong>, datos del dispositivo y de la app, la dirección IP aproximada, tus interacciones con el anuncio y datos de diagnóstico. Estos datos se utilizan para mostrar y medir los anuncios y para prevenir el fraude.</p>
+      <p>El tratamiento se rige por la <a href="https://policies.google.com/privacy">política de privacidad de Google (AdMob)</a>.</p>
+      <p><strong>No mostramos anuncios personalizados a menores.</strong> Además, puedes gestionar la personalización de anuncios, o restablecer o limitar tu Advertising ID, desde los ajustes de tu dispositivo o de tu cuenta de Google.</p>
     </section>
 
     <section id="proveedores" aria-labelledby="proveedores-titulo">
@@ -478,17 +461,19 @@
       <p>Para prestar el servicio nos apoyamos en proveedores externos:</p>
       <ul>
         <li><strong>Supabase</strong> — alojamiento de la base de datos de la clasificación diaria.</li>
-        <li><strong>Google</strong> — Google Play y facturación de las compras.</li>
+        <li><strong>Google Play</strong> — distribución en Android y facturación de las compras.</li>
+        <li><strong>Apple App Store</strong> — distribución en iOS y compras dentro de la app.</li>
+        <li><strong>Google AdMob</strong> — publicidad y medición de anuncios.</li>
       </ul>
       <p>Estos proveedores actúan como encargados del tratamiento o prestadores de servicio y solo tratan los datos necesarios para su función. Les exigimos garantías contractuales adecuadas.</p>
       <p>Algunos proveedores pueden tratar datos fuera del Espacio Económico Europeo. Cuando ocurre, la transferencia se ampara en mecanismos válidos, como las cláusulas contractuales tipo aprobadas por la Comisión Europea u otras garantías equivalentes.</p>
-      <p>Supabase aloja únicamente la información de la clasificación descrita en esta política (identificador anónimo, apodo y puntuación). La app le envía esos datos mediante peticiones HTTPS a su API REST. El resto del juego no envía datos.</p>
+      <p>Supabase aloja únicamente la información de la clasificación descrita en esta política (identificador anónimo, apodo y puntuación). La app le envía esos datos mediante peticiones HTTPS a su API REST. Al margen de la publicidad servida por AdMob (sección 7), el resto del juego no envía datos.</p>
     </section>
 
     <section id="conservacion" aria-labelledby="conservacion-titulo">
       <h2 id="conservacion-titulo">9. Conservación</h2>
       <ul>
-        <li><strong>Datos del dispositivo:</strong> se conservan hasta que desinstalas la app o borras sus datos desde los ajustes de Android.</li>
+        <li><strong>Datos del dispositivo:</strong> se conservan hasta que desinstalas la app o borras sus datos desde los ajustes de Android o iOS.</li>
         <li><strong>Datos de la Liga:</strong> mientras el servicio de clasificación esté activo o hasta que solicites su supresión.</li>
         <li><strong>Puntuaciones históricas y ganadores:</strong> pueden conservarse de forma agregada o anonimizada, por ejemplo para estadísticas o para el historial de ganadores.</li>
       </ul>
@@ -506,7 +491,7 @@
         <li>Portabilidad de tus datos.</li>
         <li>Retirada del consentimiento, cuando el tratamiento se base en él.</li>
       </ul>
-      <p>Para ejercerlos, escribe a <a href="mailto:soporte@quackdoku.com">soporte@quackdoku.com</a> indicando el <strong>apodo o identificador de jugador</strong> que usas en la Liga. Podemos pedirte una verificación razonable para asegurarnos de que la solicitud corresponde a ese jugador.</p>
+      <p>Para ejercerlos, escribe a <a href="mailto:quackdoku@gmail.com">quackdoku@gmail.com</a> indicando el <strong>apodo o identificador de jugador</strong> que usas en la Liga. Podemos pedirte una verificación razonable para asegurarnos de que la solicitud corresponde a ese jugador.</p>
       <p>Responderemos en un plazo aproximado de un mes. Si consideras que no hemos atendido tu solicitud correctamente, puedes reclamar ante la <strong>Agencia Española de Protección de Datos (AEPD)</strong>, en <a href="https://www.aepd.es">www.aepd.es</a>.</p>
     </section>
 
@@ -530,13 +515,13 @@
     <section id="cambios" aria-labelledby="cambios-titulo">
       <h2 id="cambios-titulo">13. Cambios en esta política</h2>
       <p>Podemos actualizar esta política para reflejar cambios en el juego, en los proveedores o en la normativa. La fecha de última actualización figura al principio y al final de esta página.</p>
-      <p>Si el cambio es sustancial —por ejemplo, la activación de anuncios reales o la incorporación de nuevas categorías de datos—, avisaremos en la app o en la ficha de Google Play antes de aplicarlo.</p>
+      <p>Si el cambio es sustancial —por ejemplo, la incorporación de nuevas categorías de datos o de nuevos proveedores—, avisaremos en la app o en la ficha de la tienda de aplicaciones antes de aplicarlo.</p>
     </section>
 
     <section id="contacto" aria-labelledby="contacto-titulo">
       <h2 id="contacto-titulo">14. Contacto</h2>
       <p>Para cualquier duda sobre esta política o sobre tus datos, escribe a:</p>
-      <p><a href="mailto:soporte@quackdoku.com"><mark class="todo" title="Sustituir si el buzón aún no existe">soporte@quackdoku.com</mark></a><br>Responsable: Héctor Mavrogenis · España</p>
+      <p><a href="mailto:quackdoku@gmail.com">quackdoku@gmail.com</a><br>Responsable: Héctor Mavrogenis · España</p>
 
       <h3>Esta página web, el alojamiento y las cookies</h3>
       <p>Esta política es una página estática y autocontenida: no carga recursos externos (sin CDN, sin fuentes de terceros y sin imágenes remotas).</p>
@@ -552,7 +537,7 @@
 
     <section id="english" lang="en" aria-labelledby="en-title">
       <header class="doc-head" id="en-top">
-        <p class="kicker">QuackDoku · Android puzzle game</p>
+        <p class="kicker">QuackDoku · Puzzle game for Android and iOS</p>
         <h2 id="en-title">Privacy Policy — QuackDoku</h2>
         <p class="lead">This policy explains what data QuackDoku processes, where it is stored and why. It is written to be understood without technical knowledge.</p>
         <p class="meta">Last updated: <time datetime="2026-11-30">November 30, 2026</time> · <a href="#top" lang="es">Versión en español</a></p>
@@ -566,7 +551,7 @@
           <li><a href="#en-data">What data we process</a></li>
           <li><a href="#en-not-collected">Data we do not collect</a></li>
           <li><a href="#en-leaderboard">Public leaderboard</a></li>
-          <li><a href="#en-purchases">Purchases on Google Play</a></li>
+          <li><a href="#en-purchases">Purchases on Google Play and the App Store</a></li>
           <li><a href="#en-ads">Ads</a></li>
           <li><a href="#en-providers">Providers and international transfers</a></li>
           <li><a href="#en-retention">Retention</a></li>
@@ -584,10 +569,11 @@
         <ul>
           <li><strong>No account needed.</strong> You can play without registering and without giving us your name, email or phone number.</li>
           <li><strong>Almost everything stays on your phone.</strong> Progress, score, Duck-coins, skins, avatar and settings are stored only on your device and are not sent anywhere.</li>
+          <li><strong>Available on Android and coming soon to iOS.</strong> The same policy applies to both platforms.</li>
           <li><strong>The daily League does use a server.</strong> To take part we send an anonymous identifier, a nickname and your score for the day; the ranking is public to other players.</li>
-          <li><strong>Payments are handled by Google Play.</strong> We do not receive or store your card details.</li>
-          <li><strong>Ads are simulated.</strong> There is currently no third-party advertising SDK collecting data.</li>
-          <li><strong>You can exercise your rights</strong> by writing to <a href="mailto:soporte@quackdoku.com">soporte@quackdoku.com</a>.</li>
+          <li><strong>Payments are handled by Google Play and Apple.</strong> On Android they are handled by Google Play and on iOS by the Apple App Store; we do not receive or store your card details.</li>
+          <li><strong>Ads are served through Google AdMob.</strong> AdMob may process the Advertising ID and technical data to show and measure ads and to prevent fraud (see section 7).</li>
+          <li><strong>You can exercise your rights</strong> by writing to <a href="mailto:quackdoku@gmail.com">quackdoku@gmail.com</a>.</li>
         </ul>
       </section>
 
@@ -598,20 +584,20 @@
           <dt>Controller</dt>
           <dd>Héctor Mavrogenis — individual developer (natural person), Spain.</dd>
           <dt>App</dt>
-          <dd>QuackDoku, a puzzle game for Android.</dd>
+          <dd>QuackDoku, a puzzle game for Android and iOS.</dd>
           <dt>App identifier</dt>
           <dd><code>com.hectormd1.quackdoku</code></dd>
           <dt>Platforms</dt>
-          <dd>Android. An iOS version is planned but not yet published.</dd>
+          <dd>Android and, coming soon, iOS. The same policy applies to both platforms.</dd>
           <dt>Privacy contact</dt>
-          <dd><a href="mailto:soporte@quackdoku.com"><mark class="todo" title="Replace if the mailbox does not exist yet">soporte@quackdoku.com</mark></a></dd>
+          <dd><a href="mailto:quackdoku@gmail.com">quackdoku@gmail.com</a></dd>
         </dl>
         <p>For any question about this policy, write to the address above.</p>
       </section>
 
       <section id="en-data" aria-labelledby="en-data-title">
         <h3 id="en-data-title">3. What data we process</h3>
-        <p>We distinguish two groups: data that stays on your device and data sent to our provider for the daily League. We process nothing else. We apply the principle of data minimisation: we only process what is needed for the game to work and for the League.</p>
+        <p>We distinguish two groups: data that stays on your device and data sent to our provider for the daily League. We process nothing else directly. We apply the principle of data minimisation: we only process what is needed for the game to work and for the League.</p>
 
         <div class="table-wrap">
           <table>
@@ -687,19 +673,18 @@
 
       <section id="en-not-collected" aria-labelledby="en-not-collected-title">
         <h3 id="en-not-collected-title">4. Data we do not collect</h3>
-        <p>We do not collect or request:</p>
+        <p>The developer does not collect or request directly:</p>
         <ul>
           <li>Your email address.</li>
           <li>Your real name (it is not required; see the nickname warning in section 5).</li>
           <li>Your phone number.</li>
           <li>Your contacts.</li>
-          <li>Your location.</li>
+          <li>Your precise location (GPS).</li>
           <li>Your camera or microphone.</li>
           <li>Your files, photos or documents.</li>
-          <li>Your Advertising ID.</li>
           <li>Hardware identifiers, such as the IMEI or MAC address.</li>
         </ul>
-        <p>We do not create accounts or store passwords either. The nickname is the only free-text field; if you type your real name there, it will be treated as a public nickname (see section 5).</p>
+        <p>Specifically, the developer does not directly collect your email, phone number, contacts, precise location, camera, microphone or files. However, advertising providers may process the Advertising ID and other technical data as explained in section 7; the developer does not receive or store them. We do not create accounts or store passwords either. The nickname is the only free-text field; if you type your real name there, it will be treated as a public nickname (see section 5).</p>
       </section>
 
       <section id="en-leaderboard" aria-labelledby="en-leaderboard-title">
@@ -712,17 +697,18 @@
       </section>
 
       <section id="en-purchases" aria-labelledby="en-purchases-title">
-        <h3 id="en-purchases-title">6. Purchases on Google Play</h3>
-        <p>Duck-coin packs bought with real money are processed through <strong>Google Play</strong>. Google handles the payment and acts as the billing platform.</p>
-        <p>We <strong>do not receive or store card details</strong> or bank information. We only receive Google’s confirmation of the purchase and the identifier of the purchased product; with that we credit the coins on your device.</p>
-        <p>Google’s processing of payment data is governed by <a href="https://policies.google.com/privacy">Google’s privacy policy</a>.</p>
-        <p class="fine">In versions where the purchase is still simulated, no real charge is made.</p>
+        <h3 id="en-purchases-title">6. Purchases on Google Play and the App Store</h3>
+        <p>Duck-coin packs bought with real money are processed through <strong>Google Play</strong> on Android and the <strong>Apple App Store</strong> (In-App Purchase) on iOS. Each platform handles the payment and acts as the billing system.</p>
+        <p>We <strong>do not receive or store card or payment details</strong>. We only receive from the platform the confirmation of the purchase and the identifier of the purchased product; with that we credit the coins on your device.</p>
+        <p>Google’s processing of payment data is governed by the <a href="https://policies.google.com/privacy">Google Play privacy policy</a>; Apple’s, by the <a href="https://www.apple.com/legal/privacy/">Apple privacy policy</a>.</p>
       </section>
 
       <section id="en-ads" aria-labelledby="en-ads-title">
         <h3 id="en-ads-title">7. Ads</h3>
-        <p>Ads in QuackDoku are currently <strong>simulated</strong>: they are shown inside the game itself and are not connected to any advertising network. No third-party advertising SDK is integrated, so no ad provider collects data through the app at this time.</p>
-        <p>If we enable real ads in the future (for example, Google AdMob), we will update this policy before activating them and explain what data the ad provider collects, for what purpose and on what legal basis. We do not claim that advertising data is collected today, because it is not.</p>
+        <p>QuackDoku shows ads, including <strong>rewarded ads</strong>, through <strong>Google AdMob</strong>, a third-party advertising provider.</p>
+        <p>AdMob may collect and process data such as the <strong>device advertising identifier (Advertising ID / IDFA)</strong>, device and app data, approximate IP address, your interactions with the ad and diagnostic data. This data is used to show and measure ads and to prevent fraud.</p>
+        <p>This processing is governed by the <a href="https://policies.google.com/privacy">Google (AdMob) privacy policy</a>.</p>
+        <p><strong>We do not show personalised ads to minors.</strong> You can also manage ad personalisation, or reset or limit your Advertising ID, in your device or Google account settings.</p>
       </section>
 
       <section id="en-providers" aria-labelledby="en-providers-title">
@@ -730,17 +716,19 @@
         <p>To provide the service we rely on external providers:</p>
         <ul>
           <li><strong>Supabase</strong> — hosting of the daily leaderboard database.</li>
-          <li><strong>Google</strong> — Google Play and billing for purchases.</li>
+          <li><strong>Google Play</strong> — distribution on Android and billing for purchases.</li>
+          <li><strong>Apple App Store</strong> — distribution on iOS and in-app purchases.</li>
+          <li><strong>Google AdMob</strong> — advertising and ad measurement.</li>
         </ul>
         <p>These providers act as processors or service providers and only process the data needed for their function. We require appropriate contractual safeguards.</p>
         <p>Some providers may process data outside the European Economic Area. Where this happens, the transfer is covered by valid mechanisms, such as the Standard Contractual Clauses approved by the European Commission or other equivalent safeguards.</p>
-        <p>Supabase hosts only the leaderboard information described in this policy (anonymous identifier, nickname and score). The app sends that data to Supabase through HTTPS requests to its REST API. The rest of the game sends no data.</p>
+        <p>Supabase hosts only the leaderboard information described in this policy (anonymous identifier, nickname and score). The app sends that data to Supabase through HTTPS requests to its REST API. Apart from the advertising served by AdMob (section 7), the rest of the game sends no data.</p>
       </section>
 
       <section id="en-retention" aria-labelledby="en-retention-title">
         <h3 id="en-retention-title">9. Retention</h3>
         <ul>
-          <li><strong>Device data:</strong> kept until you uninstall the app or clear its data in Android settings.</li>
+          <li><strong>Device data:</strong> kept until you uninstall the app or clear its data in Android or iOS settings.</li>
           <li><strong>League data:</strong> while the leaderboard service is active or until you request its deletion.</li>
           <li><strong>Historical scores and winners:</strong> may be kept in aggregate or anonymised form, for example for statistics or the winners’ history.</li>
         </ul>
@@ -758,7 +746,7 @@
           <li>Data portability.</li>
           <li>Withdrawal of consent, where processing is based on consent.</li>
         </ul>
-        <p>To exercise them, write to <a href="mailto:soporte@quackdoku.com">soporte@quackdoku.com</a> stating the <strong>nickname or player identifier</strong> you use in the League. We may ask for reasonable verification to make sure the request belongs to that player.</p>
+        <p>To exercise them, write to <a href="mailto:quackdoku@gmail.com">quackdoku@gmail.com</a> stating the <strong>nickname or player identifier</strong> you use in the League. We may ask for reasonable verification to make sure the request belongs to that player.</p>
         <p>We will reply within approximately one month. If you believe we have not handled your request correctly, you can lodge a complaint with the <strong>Spanish Data Protection Agency (AEPD)</strong>, at <a href="https://www.aepd.es">www.aepd.es</a>.</p>
       </section>
 
@@ -782,13 +770,13 @@
       <section id="en-changes" aria-labelledby="en-changes-title">
         <h3 id="en-changes-title">13. Changes to this policy</h3>
         <p>We may update this policy to reflect changes in the game, in our providers or in the law. The last-updated date appears at the top and at the bottom of this page.</p>
-        <p>If a change is substantial — for example, enabling real ads or adding new categories of data — we will notify you in the app or in the Google Play listing before it takes effect.</p>
+        <p>If a change is substantial — for example, adding new categories of data or new providers — we will notify you in the app or in the app store listing before it takes effect.</p>
       </section>
 
       <section id="en-contact" aria-labelledby="en-contact-title">
         <h3 id="en-contact-title">14. Contact</h3>
         <p>For any question about this policy or your data, write to:</p>
-        <p><a href="mailto:soporte@quackdoku.com"><mark class="todo" title="Replace if the mailbox does not exist yet">soporte@quackdoku.com</mark></a><br>Controller: Héctor Mavrogenis · Spain</p>
+        <p><a href="mailto:quackdoku@gmail.com">quackdoku@gmail.com</a><br>Controller: Héctor Mavrogenis · Spain</p>
 
         <h4>This website, hosting and cookies</h4>
         <p>This policy is a static, self-contained page: it loads no external resources (no CDN, no third-party fonts and no remote images).</p>
@@ -802,7 +790,7 @@
   </main>
 
   <footer class="doc-foot">
-    <p><strong>QuackDoku</strong> — Héctor Mavrogenis · <a href="mailto:soporte@quackdoku.com">soporte@quackdoku.com</a></p>
+    <p><strong>QuackDoku</strong> — Héctor Mavrogenis · <a href="mailto:quackdoku@gmail.com">quackdoku@gmail.com</a></p>
     <p>Última actualización: <time datetime="2026-11-30">30 de noviembre de 2026</time><br>
     <span lang="en">Last updated: <time datetime="2026-11-30">November 30, 2026</time></span></p>
     <p class="fine">Esta política describe el tratamiento de datos de la aplicación QuackDoku (<code>com.hectormd1.quackdoku</code>). Se redacta en lenguaje claro y no constituye asesoramiento jurídico.</p>
